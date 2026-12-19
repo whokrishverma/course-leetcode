@@ -2,7 +2,7 @@
 **Difficulty:** Easy
 **Tags:** Array, Two Pointers, String
 **Runtime:** 1 ms
-**Memory:** 43416000
+**Memory:** 42804000
 ## Problem
 Given a string 
 s
